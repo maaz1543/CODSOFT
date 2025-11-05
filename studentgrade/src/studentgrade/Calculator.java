@@ -8,9 +8,7 @@ public class Calculator {
 		Calci ob=new Calci();
 		ob.std();
 		ob.ptr();
-		
 	}
-
 }
 class Calci
 {
